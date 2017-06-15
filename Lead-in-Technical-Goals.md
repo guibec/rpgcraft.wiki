@@ -1,4 +1,4 @@
-# Goals Purpose
+## Goals Purpose
   * To establish a baseline of the game engine's technical competence.
   * To strike a balance between early rapid iteration and reducing long-tail development costs
   * To enable continued rapid-iteration environment even after scale of project as increased significantly
