@@ -1,3 +1,3 @@
 Welcome to the rpgcraft wiki!
 
-_Looking down on Tiles since 1995._
+_We've been looking down on Tiles since 1995._
