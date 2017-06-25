@@ -12,8 +12,12 @@ _We've been looking down on Tiles since 1995._
 
 * Terraria https://terraria.org
 ![Terraria](http://505games.com/wp-content/uploads/Screenshot-2-1.jpg)
+
 * Minecraft https://minecraft.net
 ![Minecraft](https://minecraft.net/static/pages/img/index-hero-og.088fb7996b03.jpg)
 
 * RPGMaker http://www.rpgmakerweb.com/
 ![RPGMaker](http://d289qh4hsbjjw7.cloudfront.net/rpgmaker-20130522223546811/files/FeatureXP4.jpg)
+
+* Wayward http://www.waywardgame.com/
+![Wayward](http://www.waywardgame.com/img/desert-farm.png)
