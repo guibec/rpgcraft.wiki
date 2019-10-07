@@ -1,22 +1,25 @@
 # Vision
-Creating a tool that allows other people to create RPG like games.
+Creating a modern tool that allows other people to create RPG like games
 
-# Tool
-We are building an editor, an ecosystem. Our main comparison is RPGMaker.
+# Competitor
+[RPGMaker](https://www.rpgmakerweb.com/)
 
-# Tenets
-* We can import RPGMaker levels. 
-* Coding is fail-safe, we would rather have an incorrect behavior than a crash.
+# Similar
+* We can import RPGMaker levels and all main features of RPGMaker.
 
 # How are we different
-* In game mode, we have a built-in chat system.
-* In game mode, you can interact with "ghosts" of other players playing the same game.
+* There's a chat feature that allows players to interact with other players.
+* There's a ghost feature, that allows players to interact with other live players.
+* We have a landing page, similar to itch.io / [Roblox](www.roblox.com)where levels are uploaded.
+* We are compatible with all major platforms: Windows, Web Browser, Mobile.
 
 # Alpha, Beta, Gold
 ## Alpha
 * You can build Dragon Warrior 1 with the chat and ghost features.
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiszJ_QpYrlAhVKoZ4KHWqwAVwQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fdragonquest%2Fcomments%2F9wytc8%2Fcome_join_me_as_i_continue_my_quest_to_play%2F&psig=AOvVaw0VK4Xceo6OJEikRl8TlE8X&ust=1570542692105535)
+![Dragon Warrior 1](https://i.redd.it/e8cwq7pzk9y11.png)
 ## Beta
 * You can build Final Fantasy 1 with the chat and ghost features.
+![Final Fantasy 1](http://uffsite.net/ff1/images/maps/coneriamap1.gif)
 ## Gold
 * You can build Final Fantasy IV with the chat and ghost features.
+![Final Fantasy IV](https://gaminghistory101.files.wordpress.com/2013/09/ff2_2.jpg)
