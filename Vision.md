@@ -9,9 +9,11 @@ Creating a modern tool that allows other people to create RPG like games
 * We can import RPGMaker levels and all main features of RPGMaker.
 
 # How are we different
-* There's a chat feature that allows players to interact with other players.
-* There's a ghost feature, that allows players to interact with other live players.
-* We have a landing page, similar to itch.io / [Roblox](www.roblox.com)where levels are uploaded.
+* A chat feature that allows players to interact with other players.
+* ![Mock-up](http://i.imgur.com/XZfYhlZ.png)
+* A ghost feature, that allows players to interact with other live players. 
+* ![TODO: Better mockup](https://static.giga.de/wp-content/uploads/2016/03/Trackmania-Turbo-Multiplayer.jpg)
+* A landing page, similar to [itch.io](https://itch.io/) / [Roblox](www.roblox.com) where levels are uploaded and played.
 * We are compatible with all major platforms: Windows, Web Browser, Mobile.
 
 # Alpha, Beta, Gold
